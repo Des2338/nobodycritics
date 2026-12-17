@@ -7,31 +7,46 @@
 
   <!-- blog.html is inside /ross/, so go up one level -->
   <link rel="stylesheet" href="../stylesheet.css" />
+  <link rel="stylesheet" href="../css/blog-navigation.css" />
 </head>
 
 <body class="blog-layout">
 
-  <!-- LEFT VERTICAL NAV -->
-  <nav id="side-nav">
-    <div class="side-brand">
-      <a class="side-brand-link" href="/index.html">Nobody Critics</a>
-      <div class="side-redline"></div>
-    </div>
-
-    <ul class="side-menu">
-      <li><a href="review.html">Ross Reviews</a></li>
-
-      <li class="side-divider"></li>
-
-      <li><a href="../daniel/review.html">Daniel Reviews</a></li>
-      <li><a href="../books/review.html">Book Reviews</a></li>
-      <li><a href="../daniel/blog.html">Daniel Blog</a></li>
-
-      <li class="side-divider"></li>
-
+  <!-- MAIN HORIZONTAL NAVIGATION -->
+  <nav id="main-nav" class="blog-top-nav" aria-label="Main navigation">
+    <a class="blog-nav-brand" href="../index.html">Nobody Critics</a>
+    <ul>
+      <li>
+        <details class="blog-nav-group" name="blog-main-menu">
+          <summary class="nav-label">Daniel</summary>
+          <ul class="secondary-nav">
+            <li><a href="../daniel/review.html">Reviews</a></li>
+            <li><a href="../books/review.html">Book Reviews</a></li>
+            <li><a href="../daniel/blog.html">Blog</a></li>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="blog-nav-group" name="blog-main-menu">
+          <summary class="nav-label">Ross</summary>
+          <ul class="secondary-nav">
+            <li><a href="../ross/review.html">Reviews</a></li>
+            <li><a href="../ross/blog.html" aria-current="page">Blog</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="../index.html">Home</a></li>
+      <li>
+        <details class="blog-nav-group" name="blog-main-menu">
+          <summary class="nav-label">Blog</summary>
+          <ul class="secondary-nav">
+            <li><a href="../daniel/blog.html">Daniel’s Blog</a></li>
+            <li><a href="../ross/blog.html" aria-current="page">Ross’s Blog</a></li>
+          </ul>
+        </details>
+      </li>
       <li><a href="../podcast.html">Podcast</a></li>
       <li><a href="../shop.html">Shop</a></li>
-      <li><a href="../index.html">Home</a></li>
       <li><a href="../about.html">About</a></li>
     </ul>
   </nav>
